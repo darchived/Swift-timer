@@ -108,7 +108,7 @@ private fun SwiftTimerApp() {
                         Text("TIMER", color = muted, fontSize = 9.sp, letterSpacing = 2.sp)
                     }
                 }
-                Text("0.1.0 · ANDROID", color = muted, fontSize = 10.sp)
+                Text("0.0.1 · ANDROID", color = muted, fontSize = 10.sp)
             }
 
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
